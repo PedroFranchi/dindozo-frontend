@@ -1,11 +1,11 @@
-interface Rule {
+export interface Rule {
     keyword: string
     category_id?: number
 }
 
-interface RuleCreate extends Rule {}
+export interface RuleCreate extends Rule {}
 
-interface RuleResponse extends Rule {
+export interface RuleResponse extends Rule {
     id: number
     created_at: string
 }

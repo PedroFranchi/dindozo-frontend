@@ -5,3 +5,10 @@ export interface Summary {
     month: number
     year: number
 }
+
+export interface MonthlySummary {
+    year: number
+    month: number
+    income: number
+    expenses: number
+}
